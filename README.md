@@ -3,7 +3,7 @@
 =======
 # Telegram Bot
 
-A simple Telegram bot that responds to /start command
+A simple Telegram bot that responds to /start command.
 
 ## Setup
 
